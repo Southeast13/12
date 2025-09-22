@@ -1,0 +1,6 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp" android:height="160dp" android:viewportWidth="120" android:viewportHeight="160">
+    <!-- simple tree shape: trunk + foliage -->
+    <path android:fillColor="#8B5A2B" android:pathData="M52,110 L68,110 L68,150 L52,150 Z"/>
+    <path android:fillColor="#2E7D32" android:pathData="M60,20 C30,40 30,80 60,90 C90,80 90,40 60,20 Z"/>
+</vector>

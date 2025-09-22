@@ -1,0 +1,12 @@
+workflows:
+  android-workflow:
+    name: Android Debug Build
+    environment:
+      vars:
+        # Adjust JAVA_HOME if you need another path on the runner
+        JAVA_HOME: "/usr/lib/jvm/java-17-openjdk"
+    scripts:
+      - echo "Using system gradle to build (safe on Codemagic)."
+      - gradle assembleDebug
+    artifacts:
+      - app/build/outputs/**/*.apk
